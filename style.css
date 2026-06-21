@@ -1,0 +1,72 @@
+#container {
+    background-color: rgb(255, 196, 88);
+    border-radius: 20px;
+    width: 600px;
+    height: 700px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+h1 {
+    color: black;
+    align-self: center;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-image: url('food.png');
+    background-size: cover;
+    color: beige;
+}
+
+#tip {
+    display: none;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Roboto', sans-serif;
+    margin: 20px;
+    padding: 20px;
+}
+
+input {
+    padding: 6px;
+    border-radius: 5px;
+}
+
+#addTip {
+    font-family: 'Roboto', sans-serif;
+    background-color: fuchsia;
+    padding: 5px;
+    border-radius: 7px;
+    border: none;
+}
+
+#btn {
+    font-family: 'Roboto', sans-serif;
+    background-color: blue;
+    padding: 5px;
+    border-radius: 7px;
+    border: none;
+    margin-top: 8px;
+}
+
+#showTotalAmountToPay {
+    display: flex;
+}
+
+#billSplit, #totalTip, #totalAmount {
+    font-family: 'Roboto', sans-serif;
+    background-color: #fdff7c;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid black;
+}
+
+span, p {
+    color: black;
+}
